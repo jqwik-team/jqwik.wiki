@@ -6,4 +6,4 @@ Every feature is supposed to solve a real testing need or problem. Thus, only fe
 
 ### Jqwik is built on the idea that software can be specified by providing executable examples plus properties
 
-Thus example-based testing and property-based testing are the two areas on which Jqwik focuses. 
+Thus [example-based testing](Example-based-Testing) and [property-based testing](Property-Testing) are the two areas on which Jqwik focuses. 
