@@ -21,4 +21,4 @@ one if necessary.
 
 ### Related Pages
 
-[[For-All-Parameters|Property-Testing:For-All-Parameters]]
+[[For-All-Parameters|For-All-Parameters]]
