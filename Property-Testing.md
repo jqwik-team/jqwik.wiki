@@ -13,8 +13,12 @@ Write a method annotated with @Property that returns a boolean value:
     }
 
 ## Rationale
-Having an annotation that marks a property is symmetrical to how examples work. 
+Having an annotation that marks a property is symmetrical to how examples work.
 
-Using a boolean as a return value makes it very straightforward to formulate a property 
+Using a boolean as a return value makes it very straightforward to formulate a property
 without having to use an additional assertion construct or library. And it still allows to use
 one if necessary.
+
+### Related Pages
+
+[[For-All-Parameters|Property-Testing:For-All-Parameters]]
