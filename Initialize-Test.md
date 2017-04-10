@@ -10,23 +10,23 @@ Jqwik will instantiate the container class for each and every example or propert
 method. Thus, you can use Java's mechanism of member initialization and constructors
 to perform everything that needs to be setup before each test run.
 
-import net.jqwik.api.properties.*
-class MyTests {
+    import net.jqwik.api.properties.*
+    class MyTests {
 
-    MyTests() {
-      // do setup
-    }
+        MyTests() {
+          // do setup
+        }
 
-    @Property
-    boolean myProperty(...) {
-      return ...;
-    }
+        @Property
+        boolean myProperty(...) {
+          return ...;
+        }
 
-    @Example
-    void myExample() {
-      ...
+        @Example
+        void myExample() {
+          ...
+        }
     }
-}
 
 ## Rationale
 

@@ -10,24 +10,24 @@ Since Java 7 the interface `java.lang.AutoCloseable` exists, which can
 for example be used in try with ressource constructs. Jqwik uses this
 interface and will invoke the close-Method after each test invokation.
 
-import net.jqwik.api.properties.*
-class MyTests implements AutoCloseable {
+    import net.jqwik.api.properties.*
+    class MyTests implements AutoCloseable {
 
-    @Property
-    boolean myProperty(...) {
-      return ...;
-    }
+      @Property
+      boolean myProperty(...) {
+        return ...;
+      }
 
-    @Example
-    void myExample() {
-      ...
-    }
+      @Example
+      void myExample() {
+        ...
+      }
 
-    @Override
-    public void close() {
-      // tear down code
+      @Override
+      public void close() {
+        // tear down code
+      }
     }
-}
 
 ## Rationale
 
