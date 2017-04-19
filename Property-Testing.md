@@ -4,7 +4,7 @@ I want to be able to specify properties that should hold for a program or a piec
 ## Jqwik's Solution
 Write a method annotated with @Property that returns a boolean value:
 
-    import net.jqwik.api.properties.Property
+    import net.jqwik.api.Property
     class ArrayListProperties {
         @Property
         boolean aNewArrayListIsEmpty() {
