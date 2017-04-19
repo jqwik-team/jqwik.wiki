@@ -12,7 +12,7 @@ length".
 A @Property test method can have one or more parameters that are annotated with
 @ForAll:
 
-    import net.jqwik.api.properties.*
+    import net.jqwik.api.*
     class StringComparisonProperties {
         @Property
         boolean compareStringWorksOnAllLengthOfStrings(
