@@ -32,5 +32,3 @@ Requiring to annotate a parameter with @ForAll communicates the purpose of
 this parameter and keep the option to have different kind of parameters as well.
 
 ### Related Pages
-
-[[Tear Down for each Test|Tear-Down-Test]]
